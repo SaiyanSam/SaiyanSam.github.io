@@ -44,16 +44,6 @@
     "featured": false
   },
   {
-    "id": "senet",
-    "category": "ongoing",
-    "title": "SENET",
-    "subtitle": "Selective Semantic Evidence Retention",
-    "status": "Ongoing research",
-    "description": "Memory-efficient semantic mapping through selective retention and allocation of observation histories.",
-    "thumbnail": "assets/projects/senet/thumbnail.png",
-    "file": "ongoing/senet.json"
-  },
-  {
     "id": "pact",
     "category": "ongoing",
     "title": "PACT",
@@ -107,5 +97,15 @@
     "description": "Learning when and where persistent semantic representations should be revised.",
     "thumbnail": "assets/projects/learning-where-to-revise/thumbnail.png",
     "file": "ongoing/learning-where-to-revise.json"
+  },
+  {
+    "id": "senet",
+    "category": "ongoing",
+    "title": "SENET",
+    "subtitle": "Selective Semantic Evidence Retention",
+    "status": "Ongoing research",
+    "description": "Memory-efficient semantic mapping through selective retention and allocation of observation histories.",
+    "thumbnail": "assets/projects/senet/thumbnail.png",
+    "file": "ongoing/senet.json"
   }
 ]

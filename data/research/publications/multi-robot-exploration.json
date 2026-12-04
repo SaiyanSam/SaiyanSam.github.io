@@ -16,13 +16,6 @@
     "Probabilistic Reasoning",
     "Multi-Agent Coordination"
   ],
-  "sections": [
-    {
-      "title": "Method Overview",
-      "text": "Describe the proposed method.",
-      "image": "",
-      "caption": ""
-    }
-  ],
+  "sections": [],
   "paper_coming_soon": true
 }
