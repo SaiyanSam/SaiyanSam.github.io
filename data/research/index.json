@@ -17,7 +17,7 @@
     "subtitle": "Persistent 3D semantic memory for aerial perception",
     "status": "arXiv preprint",
     "description": "A training-free persistent semantic memory framework for improving open-vocabulary UAV mapping across repeated observations.",
-    "thumbnail": "assets/projects/persem/thumbnail.png",
+    "thumbnail": "assets/projects/persem/thumbnail_v2.png",
     "file": "publications/persem.json",
     "featured": true
   },
