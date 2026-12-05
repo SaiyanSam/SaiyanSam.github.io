@@ -558,3 +558,35 @@
         object-fit: contain;
     }
 }
+
+/* Architecture-first manuscript layout */
+
+.manuscript-architecture {
+    width: 100%;
+    margin: 2rem 0;
+    padding: 0;
+}
+
+.manuscript-architecture img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.manuscript-full-abstract {
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.manuscript-full-abstract h2 {
+    margin-bottom: 1rem;
+}
+
+.manuscript-full-abstract p {
+    line-height: 1.8;
+}
+

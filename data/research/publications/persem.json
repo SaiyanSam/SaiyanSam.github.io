@@ -15,5 +15,7 @@
     "UAV",
     "Temporal Consistency"
   ],
-  "sections": []
+  "sections": [],
+  "layout": "architecture-first",
+  "architecture_image": "assets/projects/persem/figures/architecture.png"
 }

@@ -6,7 +6,7 @@
     "subtitle": "Decentralized exploration with probabilistic peer-intent reasoning",
     "status": "arXiv preprint",
     "description": "Probabilistic peer-intent modeling and multi-hop plan sharing for communication-constrained multi-robot exploration.",
-    "thumbnail": "assets/projects/ppi/thumbnail.png",
+    "thumbnail": "assets/projects/ppi/thumbnail_v2.png",
     "file": "publications/multi-robot-exploration.json",
     "featured": true
   },

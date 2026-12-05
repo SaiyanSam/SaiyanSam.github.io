@@ -269,7 +269,21 @@ function detailHTML(item, category = "manuscript") {
                 ${item.paper_coming_soon || item.paper ? resourceHTML("Paper", item.paper) : ""}
             </div>
 
-            <div class="research-intro">
+            ${item.layout === "architecture-first" &&
+                safeURL(item.architecture_image)
+                ? `
+                    <figure class="manuscript-architecture">
+                        <img src="${escapeHTML(safeURL(item.architecture_image))}"
+                             alt="${escapeHTML(item.title)} architecture">
+                    </figure>
+
+                    <div class="manuscript-full-abstract">
+                        <h2>Abstract</h2>
+                        <p>${escapeHTML(item.abstract || "")}</p>
+                        ${tagsHTML(item.tags)}
+                    </div>
+                `
+                : `<div class="research-intro">
                 <div class="research-demo">
                     ${mediaHTML(item.demo || item.thumbnail)}
                 </div>
@@ -281,7 +295,8 @@ function detailHTML(item, category = "manuscript") {
                     )}</p>
                     ${tagsHTML(item.tags)}
                 </div>
-            </div>
+            </div>`
+            }
 
             ${sections.map(sectionHTML).join("")}
         </article>
