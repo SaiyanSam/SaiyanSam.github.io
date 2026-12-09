@@ -59,16 +59,6 @@
     "file": "ongoing/pact.json"
   },
   {
-    "id": "learning-to-fly-ongoing",
-    "category": "ongoing",
-    "title": "Learning to Fly",
-    "subtitle": "Toward Photorealistic Vision-Based UAV Control and Hardware Validation",
-    "status": "Ongoing research",
-    "description": "Extending reinforcement-learning-based UAV visual servoing toward photorealistic simulation and real-world deployment.",
-    "thumbnail": "assets/projects/learning-to-fly/thumbnail.png",
-    "file": "ongoing/learning-to-fly.json"
-  },
-  {
     "id": "learning-to-disperse-learning-to-reconnect",
     "category": "ongoing",
     "title": "Learning to Disperse, Learning to Reconnect",
@@ -77,6 +67,22 @@
     "description": "Learning to balance spatial exploration with connectivity recovery in decentralized robot teams.",
     "thumbnail": "assets/projects/learning-to-disperse-reconnect/thumbnail.png",
     "file": "ongoing/learning-to-disperse-learning-to-reconnect.json"
+  },
+  {
+    "id": "aerial-reid",
+    "category": "ongoing",
+    "title": "Rethinking Aerial ReID",
+    "subtitle": "Rethinking Training and Retrieval for Aerial Person Re-Identification",
+    "status": "Ongoing research",
+    "description": "Investigating training strategies and retrieval mechanisms for robust aerial person re-identification.",
+    "thumbnail": "assets/projects/aerial-reid/thumbnail.png",
+    "file": "ongoing/aerial-reid.json",
+    "keywords": [
+      "Aerial Perception",
+      "Person Re-Identification",
+      "Representation Learning",
+      "Feature Retrieval"
+    ]
   },
   {
     "id": "resilient-swarm",

@@ -1,0 +1,25 @@
+{
+  "id": "aerial-reid",
+  "title": "Rethinking Aerial ReID",
+  "subtitle": "Rethinking Training and Retrieval for Aerial Person Re-Identification",
+  "status": "Ongoing research",
+  "description": "Investigating training strategies and retrieval mechanisms for robust aerial person re-identification.",
+  "thumbnail": "assets/projects/aerial-reid/thumbnail.png",
+  "architecture_image": "",
+  "video": "",
+  "overview": "This project investigates how training strategies and retrieval mechanisms influence aerial person re-identification. It explores identity-aware training batch construction and feature-space neighborhood refinement to improve identity matching under challenging aerial viewpoints, scale variations, and appearance changes.",
+  "current_progress": "Baseline evaluation on PRAI-1581 and AGReID v2, development of training batch sampling and retrieval refinement strategies, and multi-seed experimental validation.",
+  "keywords": [
+    "Aerial Perception",
+    "Person Re-Identification",
+    "Representation Learning",
+    "Feature Retrieval"
+  ],
+  "tags": [
+    "Aerial Perception",
+    "Person Re-Identification",
+    "Representation Learning",
+    "Feature Retrieval"
+  ],
+  "sections": []
+}
